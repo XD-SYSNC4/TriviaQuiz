@@ -1,0 +1,17 @@
+﻿@section Styles{
+    <link rel="stylesheet" href="@Url.Content("~/css/styles.css")" />
+}
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+<div class="text-center">
+    <h1 class="display-4">Trivia Quiz Web app</h1>
+    <!--<p>Test yourself on several trivia Questions.</p>-->
+</div>
+
+<div class="start-box">
+    <h2>Click The start button to begin the Quiz.</h2>
+    <a class="btn-link" asp-controller="Home" asp-action="General">Start</a>
+</div>

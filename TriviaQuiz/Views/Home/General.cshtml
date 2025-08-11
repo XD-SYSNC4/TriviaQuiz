@@ -1,0 +1,33 @@
+﻿@section Styles {
+<link rel="stylesheet" href="@Url.Content("~/css/styles2.css")" />
+}
+@model TriviaQuiz.Models.Quiz
+
+
+
+
+<h1>General Test</h1>
+<div class="border"></div>
+<form method="post"> 
+	<fieldset>
+
+		<legend>@Model.Question</legend>
+		<div class="options">
+			<label><input asp-for="UserAnswer" type="radio" value="@Model.OptionA" name="answer" required />@Model.OptionA</label>
+			<label><input asp-for="UserAnswer" type="radio" value="@Model.OptionB" name="answer" required />@Model.OptionB</label>
+			<label><input asp-for="UserAnswer" type="radio" value="@Model.OptionC" name="answer" required />@Model.OptionC</label>
+			<label><input asp-for="UserAnswer" type="radio" value="@Model.OptionD" name="answer" required />@Model.OptionD</label>
+		</div>
+		<div class="btn-holder">
+			@if (ViewBag.NextId != null)
+			{
+				<a class="btn-link2" href="@Url.Action("General", "Hone", new {id = ViewBag.PreviousId})>Previous</a>
+				<a class="btn-link" href="@Url.Action("General", "Home", new {id = ViewBag.NextId})">Next</a>
+			}
+			else
+			{
+				<a class="btn-link" href="@Url.Action("Submit", "Home", new {id = ViewBag.NextId})">Submit</a>
+			}
+		</div>
+	</fieldset>
+</form>

@@ -1,0 +1,62 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+fieldset {
+    border: none;
+}
+
+legend {
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.options {
+    margin-left: 5px;
+}
+
+label {
+    display: inline-block;
+    width: 100%;
+    padding: 5px;
+    vertical-align: middle;
+}
+
+input {
+    margin-right: 10px;
+}
+
+.btn-link {
+    padding: 0.5rem 1rem;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 7px;
+}
+
+.btn-link:hover {
+        background-color: grey;
+        color: black;
+}
+
+.btn-link2 {
+    padding: 0.5rem 1rem;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 7px;
+}
+
+    .btn-link2:hover {
+        background-color: grey;
+        color: black;
+    } 
+
+.btn-holder {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
